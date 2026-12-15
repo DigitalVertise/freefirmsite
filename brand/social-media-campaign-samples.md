@@ -79,7 +79,7 @@
 **Pillar:** Awareness and access  
 **On-image headline:** When the stakes are high, understand your options.  
 **Caption:** If you are facing a criminal investigation or charge, the details and timing matter. Obtain advice from a qualified lawyer about your specific circumstances and the proper next steps.  
-**Arabic caption:** إذا كنت تواجه تحقيقاً جنائياً أو اتهاماً، فإن التفاصيل والتوقيت matters. احصل على مشورة من محامٍ مؤهل بشأن ظروفك والخطوات المناسبة التالية.  
+**Arabic caption:** إذا كنت تواجه تحقيقاً جنائياً أو اتهاماً، فإن التفاصيل والتوقيت عاملان مهمان. احصل على مشورة من محامٍ مؤهل بشأن ظروفك والخطوات المناسبة التالية.  
 **Visual direction:** Strong typographic layout, dark navy field, subtle light gradient; no police or courtroom dramatization.  
 **CTA:** Contact the legal team | تواصل مع الفريق القانوني
 
